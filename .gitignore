@@ -1,5 +1,4 @@
-# Environment variables - NEVER commit these
-.env
+# Local env overrides stay out of git; .env itself is committed with public values only.
 .env.*
 !.env.example
 
