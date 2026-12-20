@@ -1,0 +1,223 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1790253214486,
+      "tag": "0000_live_sessions_policy_authenticated_only",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1790592702604,
+      "tag": "0001_contact_messages_rate_limits_cron_secret",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1790594275733,
+      "tag": "0002_close_six_security_findings",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1790599247144,
+      "tag": "0003_course_covers_scoped_select",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1790603148777,
+      "tag": "0004_tutor_cvs_pdf_only_and_tutor_photos",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1790604700687,
+      "tag": "0005_tutor_files_server_validated_only",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1790613528715,
+      "tag": "0006_tighten_definer_functions",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1790618211340,
+      "tag": "0007_require_admin_mfa",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1790657395105,
+      "tag": "0008_quarantine_legacy_demo",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1790657910296,
+      "tag": "0009_admin_recovery_codes",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1790683284946,
+      "tag": "0010_owner_protection_and_admin_audit",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1790683319626,
+      "tag": "0011_owner_guard_invoker",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1790686256647,
+      "tag": "0012_cancellation_refund_policy",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1792416793936,
+      "tag": "0013_igcse_admin_catalog",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1792485627640,
+      "tag": "0014_kashier_payments",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1792615111342,
+      "tag": "0015_payment_links_and_igcse_enrollments",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1792800000000,
+      "tag": "0016_payment_links_any_item",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1792900000000,
+      "tag": "0017_session_credits",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1793000000000,
+      "tag": "0018_tutor_earnings_and_student_search",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1793100000000,
+      "tag": "0019_admin_approval_for_site_bookings",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1793200000000,
+      "tag": "0020_zoom_sessions",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1793300000000,
+      "tag": "0021_host_link_retry",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1793400000000,
+      "tag": "0022_lecture_recordings",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1793500000000,
+      "tag": "0023_must_change_password",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "7",
+      "when": 1793600000000,
+      "tag": "0024_admins_read_roles",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "7",
+      "when": 1793700000000,
+      "tag": "0025_cron_status_job_name",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1793800000000,
+      "tag": "0026_recording_download_token",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "7",
+      "when": 1793900000000,
+      "tag": "0027_refunds_alerts_unpaid_purge",
+      "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "7",
+      "when": 1794000000000,
+      "tag": "0028_admins_update_profiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "7",
+      "when": 1794100000000,
+      "tag": "0029_lock_trigger_functions",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "7",
+      "when": 1794200000000,
+      "tag": "0030_shared_lectures_leads",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# Shipped as .output/public/.htaccess and public_html/.htaccess: the domain's
+# Document Root holds the built files (ostaze.com: public_html; a subdomain can
+# point at ostaze-app/.output/public), so LiteSpeed serves the built files
+# (JS/CSS/fonts/images) itself and only pages reach the Node app. Through the
+# app every file queued behind the host's per-client limits and a first visit
+# froze for minutes.
+
+# One address: www.ostaze.com -> https://ostaze.com (canonical, sitemap).
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.ostaze\.com$ [NC]
+RewriteRule ^ https://ostaze.com%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+# LiteSpeed's bot check (/.lsrecap) intercepted real visitors and page files.
+<IfModule LiteSpeed>
+RewriteEngine On
+RewriteRule .* - [E=verifycaptcha:deny]
+</IfModule>
+
+# Tell browsers to forget HTTP/3: Safari (iPhone/Mac) waited about a minute
+# on the host's QUIC before falling back, so first visits froze and parts of
+# the page never loaded. "clear" also drops what browsers cached for 30 days.
+<IfModule mod_headers.c>
+Header always set Alt-Svc "clear"
+</IfModule>
+
+# Hashed build files never change under the same name.
+<IfModule mod_headers.c>
+<FilesMatch "\.(js|css|woff2?)$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+</IfModule>
+
+# DO NOT REMOVE. CLOUDLINUX PASSENGER CONFIGURATION BEGIN
+PassengerAppRoot "/home/ostaze/ostaze-app"
+PassengerBaseURI "/"
+PassengerNodejs "/home/ostaze/nodevenv/ostaze-app/20/bin/node"
+PassengerAppType node
+PassengerStartupFile app.cjs
+# DO NOT REMOVE. CLOUDLINUX PASSENGER CONFIGURATION END

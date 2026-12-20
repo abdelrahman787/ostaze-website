@@ -1,0 +1,46 @@
+{
+  "base": "http://localhost:3999",
+  "totals": {
+    "home": {
+      "total": 1,
+      "pass": 1,
+      "fail": 0
+    },
+    "list": {
+      "total": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "static": {
+      "total": 10,
+      "pass": 10,
+      "fail": 0
+    },
+    "country": {
+      "total": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "university": {
+      "total": 29,
+      "pass": 29,
+      "fail": 0
+    },
+    "college": {
+      "total": 144,
+      "pass": 144,
+      "fail": 0
+    },
+    "subject": {
+      "total": 313,
+      "pass": 313,
+      "fail": 0
+    },
+    "tutor": {
+      "total": 6,
+      "pass": 6,
+      "fail": 0
+    }
+  },
+  "failures": []
+}
